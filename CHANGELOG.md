@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.2
+
+- Update Skopka.Abstraction.OperationResult to 0.2.2. Skopka.Identity.Infrastructure now requires System.Formats.Cbor and Microsoft.Bcl.Cryptography 10.0.16. Use the serviced .NET 10 runtime (10.0.16 or later).
+- Public APIs, sign-in behavior and stored data formats are unchanged. This patch adds no database migrations.
+
 ## 0.19.1
 
 - Automatic password login now honors `AuthenticatePasswordCommand.PhoneScope`: when a scope is passed, an entered phone number reaches only the account whose phone is in that scope, so "number + password" works for a number shared by a personal and a staff account. User names and emails still match in every scope. Without a scope the behavior is unchanged. Pass `IdentityPhoneScopes.Default` explicitly for sites that use the default scope.
