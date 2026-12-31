@@ -1,9 +1,11 @@
 # Skopka.Identity
 
-**Security update for 0.19.2.** The Abstractions package requires Skopka.Abstraction.OperationResult 0.2.2. Infrastructure requires System.Formats.Cbor and Microsoft.Bcl.Cryptography 10.0.16. Existing credentials, tokens and WebAuthn records remain compatible. Use .NET SDK 10.0.116 or a compatible .NET 10 SDK and runtime 10.0.16 or later in the 10.0 line.
+**0.19.3** is distributed under the [MIT License](https://github.com/skopka/identity/blob/v0.19.3/LICENSE). Include the copyright and permission notice when redistributing the code. Earlier releases retain their original licenses.
+
+Use Skopka.Abstraction.OperationResult 0.3.2. Infrastructure requires System.Formats.Cbor and Microsoft.Bcl.Cryptography 10.0.16. Existing credentials, tokens and WebAuthn records remain compatible. Use .NET SDK 10.0.116 or a compatible .NET 10 SDK and runtime 10.0.16 or later in the 10.0 line.
 
 [![CI](https://github.com/skopka/identity/actions/workflows/ci.yml/badge.svg)](https://github.com/skopka/identity/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/skopka/identity/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/skopka/identity/blob/v0.19.3/LICENSE)
 
 Skopka.Identity is a transport-neutral identity library for ASP.NET Core. It owns user
 lifecycle, password credentials, verification, sessions, roles and persistence while
@@ -21,7 +23,7 @@ Phone scopes let one number belong to two accounts that sign in at different pla
 
 ## Documentation
 
-Documentation for version 0.19.2. [product overview](https://products.skopka.ru/en/identity/index.html) · [English guide](https://products.skopka.ru/guides/en/identity.html) · [Руководство на русском](https://products.skopka.ru/guides/ru/identity.html) · [API reference](https://products.skopka.ru/api/identity/index.html).
+Documentation for version 0.19.3. [product overview](https://products.skopka.ru/en/identity/index.html) · [English guide](https://products.skopka.ru/guides/en/identity.html) · [Руководство на русском](https://products.skopka.ru/guides/ru/identity.html) · [API reference](https://products.skopka.ru/api/identity/index.html).
 
 ## Features
 
@@ -491,4 +493,4 @@ elapsed.
 ## License
 
 Skopka.Identity is licensed under the
-[Apache License 2.0](https://github.com/skopka/identity/blob/main/LICENSE).
+[MIT License](https://github.com/skopka/identity/blob/v0.19.3/LICENSE).

@@ -1,12 +1,12 @@
 <Project>
 
     <PropertyGroup>
-        <VersionPrefix>0.19.2</VersionPrefix>
+        <VersionPrefix>0.19.3</VersionPrefix>
         <Authors>Skopka contributors</Authors>
         <Company>Skopka</Company>
         <Product>Skopka.Identity</Product>
         <Copyright>Copyright (c) Skopka contributors</Copyright>
-        <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <PackageProjectUrl>https://products.skopka.ru/identity/</PackageProjectUrl>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <PackageTags>identity;authentication;authorization;aspnetcore;security</PackageTags>

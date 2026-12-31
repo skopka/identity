@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.3
+
+- Release the packages under the MIT License. Earlier releases retain their original terms. Use Skopka.Abstraction.OperationResult 0.3.2.
+- No changes to public APIs or data formats.
+
 ## 0.19.2
 
 - Update Skopka.Abstraction.OperationResult to 0.2.2. Skopka.Identity.Infrastructure now requires System.Formats.Cbor and Microsoft.Bcl.Cryptography 10.0.16. Use the serviced .NET 10 runtime (10.0.16 or later).
