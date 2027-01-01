@@ -1,5 +1,8 @@
 # Skopka.Identity
 
+Security patch 0.9.1 updates cryptography and Data Protection dependencies.
+Use the .NET 10.0.16 runtime or a later .NET 10 servicing release.
+
 [![CI](https://github.com/skopka/identity/actions/workflows/ci.yml/badge.svg)](https://github.com/skopka/identity/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/skopka/identity/blob/main/LICENSE)
 
