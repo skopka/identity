@@ -1,5 +1,7 @@
 # Skopka.Identity
 
+**Security update for 0.16.1.** Infrastructure requires System.Formats.Cbor and Microsoft.Bcl.Cryptography 10.0.16. Existing credentials, tokens and WebAuthn records remain compatible. Use .NET SDK 10.0.116 or a compatible .NET 10 SDK and runtime 10.0.16 or later in the 10.0 line.
+
 [![CI](https://github.com/skopka/identity/actions/workflows/ci.yml/badge.svg)](https://github.com/skopka/identity/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/skopka/identity/blob/main/LICENSE)
 
